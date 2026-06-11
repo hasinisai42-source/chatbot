@@ -1,0 +1,47 @@
+# Environment variables (SENSITIVE - contains API keys)
+.env
+.env.*
+*.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads folder (user-uploaded files)
+uploads/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
